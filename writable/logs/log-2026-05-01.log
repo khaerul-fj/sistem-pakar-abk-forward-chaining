@@ -1,0 +1,10 @@
+CRITICAL - 2026-05-01 12:55:28 --> Error: Class "App\Models\GejalaModel" not found
+[Method: GET, Route: diagnosa]
+in APPPATH\Controllers\DiagnosaController.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\DiagnosaController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DiagnosaController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\sistemPakarRti\\public\\index.php')
